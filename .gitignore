@@ -1,0 +1,41 @@
+# --- Terraform ---
+# ローカル状態ファイル
+*.tfstate
+*.tfstate.*
+
+# クラッシュレポート
+crash.log
+
+# 機密情報を含む変数ファイル（例：APIキーやパスワード）
+*.tfvars
+*.tfvars.json
+
+# Terraform作業ディレクトリ
+.terraform/
+.terraform.lock.hcl
+
+# 実行計画ファイル
+*.tfplan
+
+# terraform output で生成される一時ファイル
+terraform.tfplan
+terraform.tfstate.backup
+
+# --- AWS認証情報関連 ---
+# AWS CLI の認証情報を誤ってコミットしないように
+*.pem
+*.key
+.aws/
+
+# --- IDE / Editor ---
+# VSCode や JetBrainsなど
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OSごとの不要ファイル ---
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
